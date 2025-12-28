@@ -1,0 +1,44 @@
+[
+  {
+    "zaman": "2025-12-24 14:03:54",
+    "bina_id": 28,
+    "tur": "Apartman",
+    "rota": "[0, 16, 39, 51, 40, 32, 2, 27, 48, 28]",
+    "sebep": "Yonetici Mudahalesi"
+  },
+  {
+    "zaman": "2025-12-24 14:05:05",
+    "bina_id": 28,
+    "tur": "Apartman",
+    "rota": "[0, 16, 39, 51, 40, 32, 2, 27, 48, 28]",
+    "sebep": "Yonetici Mudahalesi"
+  },
+  {
+    "zaman": "2025-12-24 14:25:06",
+    "bina_id": 28,
+    "tur": "Apartman",
+    "rota": "[0, 16, 39, 51, 40, 32, 2, 27, 48, 28]",
+    "sebep": "Yonetici Mudahalesi"
+  },
+  {
+    "zaman": "2025-12-24 14:26:30",
+    "bina_id": 28,
+    "tur": "Apartman",
+    "rota": "[0, 16, 39, 51, 40, 32, 2, 27, 48, 28]",
+    "sebep": "Yonetici Mudahalesi"
+  },
+  {
+    "zaman": "2025-12-24 14:27:15",
+    "bina_id": 50,
+    "tur": "Kütüphane",
+    "rota": "[0, 16, 39, 51, 40, 32, 23, 34, 1, 33, 49, 50]",
+    "sebep": "Yonetici Mudahalesi"
+  },
+  {
+    "zaman": "2025-12-24 14:28:03",
+    "bina_id": 5,
+    "tur": "Apartman",
+    "rota": "[0, 45, 17, 19, 41, 20, 8, 36, 5]",
+    "sebep": "Yonetici Mudahalesi"
+  }
+]
